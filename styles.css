@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --bg: #f5f7fb;
   --card: #ffffff;
   --text: #1f2937;
@@ -6,6 +6,8 @@
   --primary: #0f766e;
   --primary-hover: #115e59;
   --border: #d1d5db;
+  --error: #b91c1c;
+  --success: #166534;
 }
 
 * {
@@ -104,4 +106,23 @@ button {
 
 button:hover {
   background: var(--primary-hover);
+}
+
+.form-message {
+  min-height: 24px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.form-message.error {
+  color: var(--error);
+}
+
+.form-message.success {
+  color: var(--success);
+}
+
+.input-error {
+  border-color: var(--error) !important;
+  outline: 2px solid color-mix(in srgb, var(--error) 25%, white) !important;
 }
