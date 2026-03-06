@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Contatos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Cadastro de Contatos</h1>
+    <p class="subtitle">Preencha os dados abaixo para registrar um novo contato.</p>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="field">
+        <label for="nome">Nome completo</label>
+        <input type="text" id="nome" name="nome" placeholder="Ex.: Maria Souza" required>
+      </div>
+
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="Ex.: maria@email.com" required>
+      </div>
+
+      <div class="field">
+        <label for="telefone">Telefone</label>
+        <input type="text" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+      </div>
+
+      <fieldset class="field-group">
+        <legend>Tipo de contato</legend>
+        <label><input type="radio" name="tipo_contato" value="pessoal" checked> Pessoal</label>
+        <label><input type="radio" name="tipo_contato" value="profissional"> Profissional</label>
+      </fieldset>
+
+      <fieldset class="field-group">
+        <legend>Preferências</legend>
+        <label><input type="checkbox" name="preferencias" value="email"> Receber contato por e-mail</label>
+        <label><input type="checkbox" name="preferencias" value="telefone"> Receber contato por telefone</label>
+        <label><input type="checkbox" name="preferencias" value="whatsapp"> Receber contato por WhatsApp</label>
+      </fieldset>
+
+      <div class="field">
+        <label for="categoria">Categoria</label>
+        <select id="categoria" name="categoria" required>
+          <option value="">Selecione...</option>
+          <option value="familia">Família</option>
+          <option value="amigo">Amigo(a)</option>
+          <option value="trabalho">Trabalho</option>
+          <option value="outro">Outro</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="observacoes">Observações</label>
+        <textarea id="observacoes" name="observacoes" rows="4" placeholder="Informações adicionais..."></textarea>
+      </div>
+
+      <button type="submit">Cadastrar contato</button>
+    </form>
+  </main>
+</body>
+</html>
